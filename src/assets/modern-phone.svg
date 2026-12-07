@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="560" viewBox="0 0 700 560" role="img" aria-label="Original illustration of a modern smartphone">
+<rect width="700" height="560" fill="#f2f3f4"/><ellipse cx="347" cy="501" rx="153" ry="20" fill="#cdd4d8" opacity=".6"/>
+<rect x="234" y="42" width="232" height="444" rx="33" fill="#26323e" stroke="#0e171c" stroke-width="11"/><rect x="251" y="76" width="198" height="356" rx="11" fill="#a9d7e6"/>
+<path d="M251 317Q350 183 449 273V432H251Z" fill="#78aa9b"/><path d="M251 365Q346 254 449 343V432H251Z" fill="#40888f"/>
+<rect x="324" y="54" width="54" height="6" rx="3" fill="#74828c"/><circle cx="349" cy="455" r="14" fill="#7d8990"/>
+<g stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round"><path d="M308 179q17-22 41-22t41 22"/><path d="M322 198q12-12 26-12t27 12"/></g><circle cx="349" cy="215" r="7" fill="#fff"/>
+<text x="350" y="526" text-anchor="middle" font-family="Arial" font-size="24" fill="#69717b">Modern Smartphone</text></svg>
